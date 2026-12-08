@@ -1,0 +1,5 @@
+.streamlit/
+firebase_key.json
+__pycache__/
+.venv/
+venv/
